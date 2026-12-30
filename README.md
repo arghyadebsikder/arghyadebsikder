@@ -1,64 +1,89 @@
+<a href="https://www.arghya.online"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/hero-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/hero-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/hero-dark.svg">
+  <img src="art/hero-light.svg" alt="Arghya Deb Sikder, অর্ঘ্য দেব সিকদার. Solving problems with mathematics, code, intelligent engineering and AI." width="100%">
+</picture></a>
+
+<a href="https://www.arghya.online/work/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/button-work-dark.svg">
+  <img src="art/button-work-light.svg" alt="See the work" height="46">
+</picture></a>
+<a href="https://arghyadeb.cv/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/button-resume-dark.svg">
+  <img src="art/button-resume-light.svg" alt="See my résumé" height="46">
+</picture></a>
+<a href="https://www.arghya.online/#contact"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/button-write-dark.svg">
+  <img src="art/button-write-light.svg" alt="Write to me" height="46">
+</picture></a>
+
+I study Computer Science and Engineering at Daffodil International University in Dhaka. I started with programming contests and mathematics, and it really clicked when I took that logic into circuits and robots. I like building software that touches the real world, and I edit videos too.
+
+## Selected work
+
+<a href="https://www.arghya.online/work/pen-plotter/"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/pen-plotter-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/pen-plotter-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/pen-plotter-dark.svg">
+  <img src="art/pen-plotter-light.svg" alt="2D Pen Plotter. A robot that writes and draws on paper for me. Built with Arduino." width="100%">
+</picture></a>
+
+<a href="https://www.arghya.online/work/smart-attendance-locker/"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/smart-locker-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/smart-locker-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/smart-locker-dark.svg">
+  <img src="art/smart-locker-light.svg" alt="Smart Attendance and Locker System. A library locker that opens with a student ID card or a phone. Built with NFC and a mobile app." width="100%">
+</picture></a>
+
+<a href="https://www.arghya.online/work/anti-deforestation/"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/anti-deforestation-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="art/anti-deforestation-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/anti-deforestation-dark.svg">
+  <img src="art/anti-deforestation-light.svg" alt="Anti-Deforestation System. EnviroSense guards a tree and raises the alarm for cutting, storms and fire. Built with ESP32, Arduino, LoRa radio and sensors." width="100%">
+</picture></a>
+
+## Software
+
+- **[Finora](https://github.com/arghyadebsikder/finora-oop)** is a mini banking system for DIU students, made by our team of five for the OOP course. Java, Spring Boot and PostgreSQL. [Try it live](https://finorapay.site)
+- **[Download Buddy](https://github.com/arghyadebsikder/downloadBuddy)** is a download manager for desktop, browser and Android, all on one Rust engine.
+- **[StudyShelf](https://github.com/arghyadebsikder/StudyShelf)** is an Android PDF library and reader for students that keeps everything on the phone. Kotlin.
+- **[My Desktop Buddy](https://github.com/arghyadebsikder/My-Desktop-Buddy)** puts water reminders, screen time and a planner on the Windows 11 taskbar. JavaScript.
+
+In open source, I proposed [explicit type casting](https://github.com/ibra-cium/kagu/pull/4) for [Kagu](https://github.com/ibra-cium/kagu), the compiler for a programming language with Bangla keywords.
+
+## Problem solving
+
+<a href="https://codeforces.com/profile/arghyadebsikder"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/solving-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/solving-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/solving-dark.svg">
+  <img src="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/solving-light.svg" alt="Charts of the problems I solved each month and my Codeforces contest rating, updated daily." width="100%">
+</picture></a>
+
+Profiles: [Codeforces](https://codeforces.com/profile/arghyadebsikder), [VJudge](https://vjudge.net/user/arghyadeb), [Beecrowd](https://judge.beecrowd.com/en/profile/1141274)
+
+| Result | Event | When |
+|:--|:--|:--|
+| **Award** | DIU-DoR Poster Presentation | May 2026 |
+| **2nd** | DIU Take-off Programming Contest, main round | Fall 2025 |
+| **2nd** | DIU Take-off Programming Contest, preliminary round | Summer 2025 |
+| **6th** | DIU CodeTrap Programming Contest | Summer 2025 |
+| **8th** | DIU Mathematics Olympiad | Summer 2025 |
+
+[See every result with its certificate](https://www.arghya.online/achievements/)
+
+## What I work with
+
+**Languages:** C, C++, Java, Python<br>
+**Hardware:** Arduino, ESP32, Raspberry Pi, STM32, circuit design, sensors<br>
+**Video:** DaVinci Resolve Studio
+
+## Say hello
+
+[LinkedIn](https://www.linkedin.com/in/arghyadebsikder/), [Telegram](https://t.me/arghyadebsikder/), [YouTube](https://www.youtube.com/@arghyadebsikder/), [Facebook](https://www.facebook.com/arghyadebsikder/) or [the contact form](https://www.arghya.online/#contact)
+
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="icons/header_black.png" />
-    <img src="icons/header_white.png" />
-</picture>
-
-<h1 align="center"> Hey! I'm Arghya Deb Sikder <img src="icons/hi.gif" width="30" /> ! </h1>
-
-<h3 align="center">I'm a Student Developer from Dhaka, Bangladesh 🤍</h3>
-
-I am a CSE student at Daffodil International University. I am passionate about competitive programming, complex algorithms, and building websites. Currently diving deep into the intersection of efficient logic and responsive design and building small projects that teach big lessons.
-
-![age](https://img.shields.io/badge/age-20-blue)
-![focus](https://img.shields.io/badge/focus-Problem%20Solver%20%26%20Web%20Enthusiast-3c9)
-
-<img width="50%" align="right" alt="Github Image" src="icons/git.svg" />
-
-- 🌱 Exploring the world of Dynamic Programming and advanced algorithms.
-- ⚡ Crafting interactive web experiences with a focus on Glassmorphism.
-- 🚀 Interested in the evolving landscape of prompt engineering.
-  <br />
-
-## 👨‍💻 Languages and Tools
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" width="60">
-<img src="icons/lang/reactjs.png" height="60" width="60">
-<img src="icons/lang/vscode.png" height="60" width="60">
-
-</div>
-
-<br >
-
-## 🏆 Github Status
-
-<picture>
-  <source width="45%" align="right" media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=arghyadebsikder&show_icons=true&hide_border=true&theme=dark" />
-  <img src="https://github-readme-stats.vercel.app/api?username=arghyadebsikder&show_icons=true&hide_border=true&theme=light" width="45%" align="right" >
-</picture>
-
-<picture>
-    <source width="45%" media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=arghyadebsikder&theme=dark" />
-    <img width="45%" src="https://streak-stats.demolab.com?user=arghyadebsikder&theme=default" />
-</picture>
-
-<br>
-
-<div align="center">
-
-### You can contact me in these medias!
-
-[<img src="https://img.shields.io/badge/facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white">](https://www.facebook.com/arghyadebsikder/)
-[<img src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://www.youtube.com/@arghyadebsikder/)
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/arghya-deb-sikder-648103364/)
-[<img src="https://img.shields.io/badge/discord-%235865F2.svg?&style=for-the-badge&logo=discord&logoColor=white">](https://discord.com/users/arghyadesikder/)
-[<img src="https://img.shields.io/badge/Portfolio-%2334D399.svg?&style=for-the-badge">](https://arghyadebsikder.github.io/)
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/arghyadebsikder/arghyadebsikder/output/github-snake.svg" alt="A snake eating my GitHub contributions" width="100%">
 </picture>

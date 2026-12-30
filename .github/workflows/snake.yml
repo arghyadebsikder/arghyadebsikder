@@ -1,45 +1,40 @@
-name: GitHub Snake Game
+name: Draw the snake and the charts
 
 on:
-  # Schedule the workflow to run daily at midnight UTC
   schedule:
-    - cron: "0 0 * * *"
-  # Allow manual triggering of the workflow
+    - cron: "17 20 * * *" # every day at 02:17 in Dhaka
   workflow_dispatch:
-  # Trigger the workflow on pushes to the main branch
   push:
-    branches:
-      - main
+    branches: [main]
+
 permissions:
   contents: write
 
 jobs:
-  generate:
+  draw:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # Step 1: Checkout the repository
-      - name: Checkout Repository
-        uses: actions/checkout@v3
-      # Step 2: Generate the snake animations
-      - name: Generate GitHub Contributions Snake Animations
+      - uses: actions/checkout@v7
+
+      - name: Draw the contribution snake
         uses: Platane/snk@v3
         with:
-          # GitHub username to generate the animation for
           github_user_name: ${{ github.repository_owner }}
-          # Define the output files and their configurations
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/github-snake.svg?color_snake=#C2311F&color_dots=#E9E1CD,#B4BDE8,#7F8EDB,#4A5EC8,#1F35B5&color_dot_border=#14204F1A
+            dist/github-snake-dark.svg?color_snake=#FF9B83&color_dots=#26367F,#5C6493,#918F9F,#C6BDB4,#FBEBC8&color_dot_border=#FBF6E914
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # Step 3: Deploy the generated files to the 'output' branch
-      - name: Deploy to Output Branch
-        uses: peaceiris/actions-gh-pages@v3
+
+      # After the snake, because it also lays the snake on the ruled paper
+      - name: Draw the problem-solving charts
+        run: python3 tools/solving.py dist
+
+      - name: Publish to the output branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
-          # Optionally, you can set a custom commit message
-          commit_message: "Update snake animation [skip ci]"
+          commit_message: "Update snake and charts [skip ci]"
