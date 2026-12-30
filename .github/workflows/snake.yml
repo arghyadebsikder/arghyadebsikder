@@ -29,7 +29,9 @@ jobs:
 
       # After the snake, because it also lays the snake on the ruled paper
       - name: Draw the problem-solving charts
-        run: python3 tools/solving.py dist
+        run: |
+          sudo chown -R "$(id -u)" dist # the snake step runs as root and owns this folder
+          python3 tools/solving.py dist
 
       - name: Publish to the output branch
         uses: peaceiris/actions-gh-pages@v4
