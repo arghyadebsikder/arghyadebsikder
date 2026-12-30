@@ -10,3 +10,4 @@ GitHub profile page of Arghya Deb Sikder. It looks like his portfolio, arghya.on
 - `.github/workflows/snake.yml` runs daily and on every push: snake and charts go to the `output` branch.
 
 Rules: facts come from the portfolio's `content/portfolio.json`. No green. Pen two (red) only for what is live. Every picture has a light and a dark version; the big ones also a narrow one for phones. The snake stays last.
+In `README.md`, keep every `<picture>` inside a `<p>` block with no blank lines in it, or GitHub breaks it apart.
